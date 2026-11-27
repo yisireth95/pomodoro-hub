@@ -1,0 +1,22 @@
+# Configuración para desplegar en Fly.io (https://fly.io/docs/elixir/).
+# Cambia `app` por un nombre libre antes de ejecutar `fly launch --no-deploy`.
+app = "podaily"
+primary_region = "mad"
+
+[build]
+
+[env]
+  PHX_HOST = "podaily.fly.dev"
+  PORT = "8080"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+
+[[vm]]
+  memory = "512mb"
+  cpu_kind = "shared"
+  cpus = 1

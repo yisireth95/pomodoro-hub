@@ -1,0 +1,22 @@
+<div class="min-h-screen flex items-center justify-center bg-base-200 px-4">
+  <div class="card w-full max-w-sm bg-base-100 shadow-xl">
+    <div class="card-body">
+      <h1 class="text-2xl font-bold text-center mb-1">Crear cuenta</h1>
+      <p class="text-center text-sm text-base-content/70 mb-4">Regístrate para empezar a usar PomodoroHub</p>
+
+      <.form :let={f} for={@changeset} action={~p"/users/register"} class="space-y-4">
+        <.input field={f[:name]} type="text" label="Nombre" />
+        <.input field={f[:email]} type="email" label="Email" />
+        <.input field={f[:password]} type="password" label="Contraseña" />
+
+        <.button phx-disable-with="Creando cuenta..." class="w-full mt-2">
+          Crear cuenta
+        </.button>
+      </.form>
+
+      <p class="text-center text-sm mt-4">
+        ¿Ya tienes cuenta? <a href={~p"/users/log_in"} class="link link-primary">Inicia sesión</a>
+      </p>
+    </div>
+  </div>
+</div>

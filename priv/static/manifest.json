@@ -1,0 +1,14 @@
+{
+  "name": "Podaily",
+  "short_name": "Podaily",
+  "description": "Pomodoro, tareas, calendario y notas",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fdf6ec",
+  "theme_color": "#a65f3f",
+  "icons": [
+    { "src": "/images/launchericon-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/images/launchericon-512x512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
