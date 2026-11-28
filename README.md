@@ -16,7 +16,7 @@ Construida con **Elixir, Phoenix LiveView y MongoDB**: la interfaz se actualiza 
 
 ---
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
 | Módulo | Qué permite hacer |
 | --- | --- |
@@ -103,12 +103,6 @@ fly deploy
 ```
 
 Variables necesarias en producción: `SECRET_KEY_BASE`, `MONGO_URL` y `PHX_HOST`.
-
-## 🗺️ Próximos pasos
-
-- [ ] Publicar una demo en Fly.io
-- [ ] Avisos del temporizador también desde otras secciones de la app
-- [ ] Exportar las estadísticas a CSV
 
 ## 👩‍💻 Autora
 
